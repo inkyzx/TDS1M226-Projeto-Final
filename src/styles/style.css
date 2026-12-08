@@ -41,8 +41,69 @@ header nav ul a:hover {
     color: #FC3B21;
 }
 
+#inicio {
+    background-color: #263138;
+    padding: 100px 80px;
+    height: 100vh;
+}
+
+#clinica {
+    background-color: #ff9b6c;
+    padding: 100px 80px;
+    height: 100vh;
+}
+
+#farmacia {
+    background-color: #263138;
+    padding: 100px 80px;
+    height: 100vh;
+}
+
+#contato{
+    background-color: #ff9b6c;
+    padding: 100px 80px;
+    height: 100vh;
+}
+
+#duvidas {
+    background-color: #263138;
+    padding: 100px 80px;
+    height: 100vh;
+}
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+.rodape {
+    background-color: rgba(255, 152, 108, 0.25);
+    padding: 64px 80px;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.rodape .links-secoes {
+    font-weight: 600;
+}
+
+.rodape nav a, #rodape p {
+    color: #263138;
+    display: block;
+    margin-top: 16px;
+}
+
+.rodape p a {
+    color: #FE503A;
+
+}

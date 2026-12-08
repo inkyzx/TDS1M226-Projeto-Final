@@ -7,10 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pet Life - Projeto Final</title>
     <link rel="shortcut icon" href="public/icon-petlife.svg" type="image/svg-xml">
-    <link rel="stylesheet" href="src/styles/style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="src/styles/style.css">
 </head>
 
 <body>
@@ -21,15 +23,66 @@
 
         <nav>
             <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Clínica</a></li>
-                <li><a href="#">Farmácia</a></li>
-                <li><a href="#">Contato</a></li>
-                <li><a href="#">Dúvidas</a></li>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#clinica">Clínica</a></li>
+                <li><a href="#farmacia">Farmácia</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#duvidas">Dúvidas</a></li>
             </ul>
         </nav>
     </header>
 
+    <main id="main-container">
+        <section id="inicio"></section>
+        <section id="clinica"></section>
+        <section id="farmacia"></section>
+        <section id="contato"></section>
+        <section id="duvidas"></section>
+    </main>
+
+    <footer>
+        <div class="rodape">
+            <div class="">
+                <a href="#inicio">
+                    <img src="src/assets/imgs/logo.svg" alt="PetLife Logo">
+                </a>
+
+                <p>Aqui a vida do seu pet é mais feliz!</p>
+            </div>
+
+            <div class="">
+                <strong class="links-secoes">Links Rápidos</strong>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#clinica">Clínica</a></li>
+                        <li><a href="#farmacia">Farmácia</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#duvidas">Dúvidas</a></li>
+                    </ul>
+                </nav>
+            </div>
     
+            <div class="links-externos">
+                <strong>Encontre-nos</strong>
+                
+                <p>WhatsApp: <a href="https://wa.me/551146194619" target="_blank">(11) 4619-4619</a></p>
+                <p>Email: <a href="mailto:petlife@petlife.com" target="_blank">petlife@petlife.com</a></p>
+                <p>Endereço: Rua dos Pets, 1 - Centro - Petlándia</p>
+            </div>
+        </div>
+        
+        <div class="">
+            <strong>Desenvolvido por <a href="https://github.com/inkyzx">&copy;inkyzx</a>2026</strong>
+
+            <div>&bull;</div>
+
+            <nav>
+                <a href="https://github.com/inkyzx">Github</a>
+                <a href="https://br.linkedin.com/in/yuribaleeirosouza">Linkedin</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
