@@ -41,6 +41,8 @@ header nav ul a:hover {
     color: #FC3B21;
 }
 
+/* -------------------------------------------------------------------- */
+
 #inicio {
     background-color: #263138;
     padding: 100px 80px;
@@ -78,12 +80,7 @@ header nav ul a:hover {
 
 
 
-
-
-
-
-
-
+/* -------------------------------------------------------------------- */
 
 .rodape {
     background-color: rgba(255, 152, 108, 0.25);
@@ -91,6 +88,19 @@ header nav ul a:hover {
     display: flex;
     justify-content: space-between;
     list-style: none;
+}
+
+.links-internos nav ul { 
+    list-style: none;
+}
+
+.links-internos nav ul li a {
+    transition: 300ms;
+}
+
+.links-internos nav ul li a:hover {
+    color: #FC3B21;
+    transform: translateX(5px);
 }
 
 .rodape .links-secoes {
@@ -106,4 +116,19 @@ header nav ul a:hover {
 .rodape p a {
     color: #FE503A;
 
+}
+
+.copyright {
+    background-color: #263138;
+    color: #fff;
+    padding: 24px 80px;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.copyright a {
+    color: #ff9b6c;
 }
