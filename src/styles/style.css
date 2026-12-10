@@ -43,11 +43,71 @@ header nav ul a:hover {
 
 /* -------------------------------------------------------------------- */
 
-#inicio {
-    background-color: #263138;
-    padding: 100px 80px;
-    height: 100vh;
+#main-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: 0 auto;
 }
+
+#inicio {
+    min-height: 100vh;
+    position: relative;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+#inicio::before {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    width: 100vw;
+    height: 300px;
+
+    background-image: url('../assets/imgs/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -1;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.img-section {
+    width: 100%;
+    max-width: 600px;
+}
+
+h1, h2 {
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.btn {
+    background-color: #ff9a6f;
+    border-radius: 8px;
+    padding: 16px 32px;
+    color: #fff;
+    font-weight: 600;
+    margin: 0 16px 16px 0
+}
+
+.btn-secondary {
+    color: #FF7258;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    padding: 16px 32px;
+}
+
 
 #clinica {
     background-color: #ff9b6c;
