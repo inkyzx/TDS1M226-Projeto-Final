@@ -2,26 +2,24 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="author" content="Yuri B. Souza">
-    <meta name="description" content="Cuidados para dar uma vida longa ao seu pet">
+    <meta name="author" content="Thais Damico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pet Life - Projeto Final</title>
-    <link rel="shortcut icon" href="public/icon-petlife.svg" type="image/svg-xml">
+    <meta name="description" content="Cuidados para dar uma vida longa ao seu pet">
 
+    <title>Petlife - Projeto final</title>
+    <link rel="shortcut icon" href="public/icon-petlife.svg" type="image/svg-xml">
+    <link rel="stylesheet" href="src/styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="src/styles/style.css">
 </head>
-
 <body>
-    <header>
-        <a href="#">
-            <img src="src/assets/imgs/logo-white.svg" alt="PetLife">
+    <header class="menu">
+        <a href="index.html">
+            <img src="./src/assets/imgs/logo-white.svg" alt="Petlife">
         </a>
 
-        <nav>
+        <nav class="nav-menu">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#clinica">Clínica</a></li>
@@ -29,49 +27,148 @@
                 <li><a href="#contato">Contato</a></li>
                 <li><a href="#duvidas">Dúvidas</a></li>
             </ul>
-        </nav>
+        </nav>    
     </header>
+    
+    <main id="container-principal">
+            <section id="inicio">
+                <img class="img-secoes" src="src/assets/imgs/start-img.svg" alt="Tutora sorrindo enquanto brinca o pet">
 
-    <main id="main-container">
-        <section id="inicio">
-            <img src="src/assets/imgs/start-img.svg" alt="ilustração de Tutora Sorrindo enquanto brinca com cãozinho">
+                <div class="caixa-texto">
+                        <h1>Cuidamos de quem cuida de você</h1>
+                        <br>
+                        <p class="paragrafo">
+                            Aqui na PetLife, entendemos que seu pet é parte da sua família e nossa missão 
+                            é oferecer os melhores serviços e produtos para garantir que ele tenha uma vida 
+                            longa, saudável e feliz ao seu lado. Aqui, cada lambida ou miado é valorizado, e 
+                            trabalhamos com dedicação e carinho para cuidar do bem-estar do seu pet.
+                            <br><br>
+                            Nossa equipe é formada por profissionais apaixonados por animais e altamente 
+                            qualificados, prontos para oferecer um atendimento acolhedor e seguro. Seja para um
+                            banho relaxante, uma tosa especial ou acompanhamento veterinário, você encontrará 
+                            tudo o que precisa aqui. Venha nos conhecer!
+                        </p>
+                    <a class="botao" href="https://wa.me/551146194619" target="_blank">Marque uma consulta</a>
+                    <a class="botao-transparente"href="#clinica">Conheça nossa clínica</a>
+                </div>
+            </section>
 
-            <div>
-                <h1>Cuidamos de quem cuida de você!</h1>
+            <section id="clinica">
+                <img class="img-secoes" src="src/assets/imgs/clinic-img.svg" alt="ilustração de uma veterinária atendendo um cãozinho">
 
-                <p>Aqui na PetLife, entendemos que seu pet é parte da sua família e nossa missão é oferecer os melhores serviços e produtos para garantir que ele tenha uma vida longa, saudável e feliz ao seu lado. Aqui, cada lambida ou miado é valorizado, e trabalhamos com dedicação e carinho para cuidar do bem-estar do seu pet.</p> 
-                
-                <p>Nossa equipe é formada por profissionais apaixonados por animais e altamente qualificados, prontos para oferecer um atendimento acolhedor e seguro. Seja para um banho relaxante, uma tosa especial ou acompanhamento veterinário, você encontrará tudo o que precisa aqui. Venha nos conhecer!</p>
+                <div class="caixa-texto">
+                        <h1>Clínica Veterinária Especializada</h1>
+                        <br>
+                        <p class="paragrafo">
+                            Sabemos a importância de cada momento que você compartilha com seu pet. Por isso, nossa equipe de profissionais se dedica a cada consulta e procedimento, com a sensibilidade e o carinho que seu pet merece. Queremos que você se sinta seguro e tranquilo, sabendo que seu amigo está recebendo o melhor, não apenas em termos de tratamento, mas também em atenção e acolhimento
+                        </p>
 
-                <a class="btn" href="https://wa.me/551146194619" target="_blank">Marque uma consulta</a>
-                <a class="btn-secondary" href="#clinica">Conheça nossa clínica</a>
-            </div>
+                        <ul>
+                            <li>Consultas e exames de rotina</li>
+                            <li>Vacinação e imunização</li>
+                            <li>Cirurgias e procedimentos veterinários</li>
+                            <li>Tratamentos e controles de doenças</li>
+                            <li>Odontologia veterinária</li>
+                            <li>Atendimento de emergência 24 horas</li>
+                            <li>Nutrição e aconselhamento alimentar personalizado</li>
+                        </ul>
+                    <a class="botao" href="https://wa.me/551146194619" target="_blank">Agendar Consulta</a>
+                    <a class="botao-transparente" href="https://maps.app.goo.gl/h1QVehccfP7HEnst9" target="_blank">Como chegar?</a>
+                </div>
+            </section>
 
-        </section>
 
-        <section id="clinica"></section>
+             <section id="farmacia">
+                 <img class="img-secoes" src="src/assets/imgs/shop-img.svg" alt="ilustração mostra uma mulher mostranso remédios em uma farmácia veterinária e pet shop">
 
-        <section id="farmacia"></section>
+                <div class="caixa-texto">
+                        <h2>Venha conhecer nosso pet shop e farmácia</h2>
+                        <br>
+                        <p class="paragrafo">
+                            Na PetLife, a saúde do seu amiguinho é levada a sério, com o cuidado e a atenção que ele merece. Nossa farmácia prioriza produtos naturais e orgânicos que ajudam na recuperação e bem-estar do seu pet. Sabemos que cada remédio, cada suplemento, é um passo em direção a mais qualidade de vida e momentos felizes ao seu lado.
+                        </p>
+                </div>
+            </section>
 
-        <section id="contato"></section>
+            <section id="contato">
+                <img class="img-secoes" src="src/assets/imgs/atendente-img.svg" alt="ilustração de uma mulher mechendo no computador, atendendo os clientes on-line">
+                    <form class="formulario">
+                        <h2>Formulário de Contato</h2>
 
-        <section id="duvidas"></section>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="name" name="Nome" placeholder="James Bond" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="Email" placeholder="james_bond@email.com" required>
+
+                        <label for="mensagem">Mensagem</label>
+                        <textarea type="text" id="mensagem" name="Mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                        
+                        <button type="submit">ENVIAR</button>
+                    </form>
+            </section>
+
+            <section id="duvidas">
+                <img src="src/assets/imgs/faq-img.svg" alt="ilustração de Rapaz Atendendo moça">
+
+                <div>
+                    <h2>Ficou alguma dúvida?</h2>
+
+                    <div>
+                        <details>
+                            <summary>Quais serviços são oferecidos pela clínica PetLife?</summary>
+                            <p>
+                                A PetLife oferece uma gama completa de serviços para garantir a saúde e o bem-estar do seu pet, com Serviços Veterinários, 
+                                Estética e Bem-Estar, Farmácia e Petshop. Para mais informações sobre os serviços acesse a seção <a href="#clinica" class="botao-transparente">clinica</a>.
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>Quais espécies de animais a clínica atende?</summary>
+                            <p>
+                                A PetLife tem uma estrutura premium para atender e tratar os mais diversos tipos de animais domésticos, 
+                                desde Cães e Gatos até animais mais incomuns e exóticos, como Coelhos, Peixes, Aves, Tartarugas, Roedores, Furões, Répteis etc.
+                                <br>
+                                Ainda ficou com dúvida? Chame um dos nossos especialistas para tirar suas dúvidas, <a href="#contato" class="botao-transparente">aqui!</a>
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>A clínica possui serviço de emergência?</summary>
+                            <p>
+                                Sim, a PetLife oferece atendimento de emergência 24 horas,
+                                garantindo suporte rápido e eficiente nos momentos mais críticos para seu pet.
+                                <br>
+                                Venha conhecer a PetLife. Encontre a rota mais fácil, <a href="https://maps.app.goo.gl/h1QVehccfP7HEnst9" target="_blank" class="botao-transparente">aqui!</a>.
+                            </p>
+                        </details>
+
+                        <details>
+                            <summary>A clínica oferece serviços de banho e tosa?</summary>
+                            <p>
+                                Sim, a PetLife oferece serviços de banho relaxante e tosa especial, buscando o conforto e a estética do seu animal de estimação. 
+                                <br><br>
+                                Aproveite a oportunidade, <b>os novos clientes recebem 10%</b> de cashback, além de <b><i>transporte gratuito.</i></b> 
+                                Agende agora mesmo o banho e tosa do seu pet, <a href="https://wa.me/551146194619" target="_blank" class="botao-transparente">aqui!</a>
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
     </main>
 
     <footer>
-        <div class="rodape">
-            <div class="">
-                <a href="#inicio">
-                    <img src="src/assets/imgs/logo.svg" alt="PetLife Logo">
+        <div id="rodape">
+            <div>
+                <a href="index.html">
+                    <img src="src/assets/imgs/logo.svg" alt="PetLife">
                 </a>
-
                 <p>Aqui a vida do seu pet é mais feliz!</p>
             </div>
 
-            <div class="links-internos">
-                <strong class="links-secoes">Links Rápidos</strong>
-
-                <nav>
+            <div>
+                <strong class="links-secoes">Links rápidos</strong>
+                <nav class="nav-menu footer">
                     <ul>
                         <li><a href="#inicio">Início</a></li>
                         <li><a href="#clinica">Clínica</a></li>
@@ -79,26 +176,30 @@
                         <li><a href="#contato">Contato</a></li>
                         <li><a href="#duvidas">Dúvidas</a></li>
                     </ul>
-                </nav>
+                </nav>    
             </div>
-    
-            <div class="links-externos">
-                <strong>Encontre-nos</strong>
-                
-                <p>WhatsApp: <a href="https://wa.me/551146194619" target="_blank">(11) 4619-4619</a></p>
+            <div>
+                <strong class="Links-externos">Encontre-nos</strong>
+                <p>WhatsApp: <a href="http://wa.me/551146194619" target="_blank">(11)4619-4619</a></p>
                 <p>Email: <a href="mailto:petlife@petlife.com" target="_blank">petlife@petlife.com</a></p>
-                <p>Endereço: Rua dos Pets, 1 - Centro - Petlándia</p>
+                <p>Endereço: <br>Rua dos Pets, 1 - Centro - Petlândia</p>
             </div>
         </div>
-        
-        <div class="copyright">
-            <strong>Desenvolvido por <a href="https://github.com/inkyzx">&copy;inkyzx</a>  2026</strong>
 
+        <div id="copyright">
+            <strong>
+                Desenvolvido por 
+                <a href="https://github.com/inkyzx" target="_blank">
+                    &copy;Inkyzx
+                </a>
+                2026
+            </strong>
             <div>&bull;</div>
-
             <nav>
-                <a href="https://github.com/inkyzx">Github</a>
-                <a href="https://br.linkedin.com/in/yuribaleeirosouza">Linkedin</a>
+                <a href="https://github.com/inkyzx" target="_blank">Github</a>
+                <a href="https://br.linkedin.com/in/yuribaleeirosouza" target="_blank">
+                    Linkedin
+                </a>
             </nav>
         </div>
     </footer>
